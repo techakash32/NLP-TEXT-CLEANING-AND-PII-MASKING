@@ -1,0 +1,15 @@
+Hi this is John, my number is [ACCOUNT_REDACTED], call me.
+My email is [EMAIL_REDACTED] for queries.
+Account number [AADHAAR_REDACTED] needs update.
+Card [CARD_REDACTED] declined.
+Aadhaar [AADHAAR_REDACTED] verify please.
+PAN [PAN_REDACTED] submitted.
+IFSC [IFSC_REDACTED] branch code.
+I live at [ADDRESS_REDACTED], near the park.
+Visit [URL_REDACTED] for more info.
+Pincode [PINCODE_REDACTED] delivery confirmed.
+Hello how are you doing today
+Call me on +91-[ACCOUNT_REDACTED] tomorrow.
+My address is [ADDRESS_REDACTED], Sector 12, Jaipur.
+Reach out at [EMAIL_REDACTED] or call [PHONE_REDACTED].
+Bank account [CARD_REDACTED] linked to IFSC [IFSC_REDACTED].

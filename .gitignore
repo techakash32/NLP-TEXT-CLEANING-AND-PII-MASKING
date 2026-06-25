@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Large datasets / generated outputs
+*.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+
+IMDB Dataset - IMDB Dataset.csv
+CLEANED DATA/
+CLEANED MESSAGE/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
